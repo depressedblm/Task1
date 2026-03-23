@@ -1,0 +1,338 @@
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Запуск приложения
+2026-03-24 01:16:55 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:16:55 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 11, 2
+2026-03-24 01:16:55 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: -5, 10, 3, -1, 0
+2026-03-24 01:16:55 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 4: 100, 50, 25, 75
+2026-03-24 01:16:55 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 5: 5; 15; 25; 35
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Обработка массива ID=0
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Min: 1, Max: 3
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sum: 6
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (bubble): [1, 2, 3]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (insertion): [1, 2, 3]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Обработка массива ID=1
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Min: 2, Max: 11
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sum: 13
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (bubble): [2, 11]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (insertion): [2, 11]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Обработка массива ID=2
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Min: -5, Max: 10
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sum: 7
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (bubble): [-5, -1, 0, 3, 10]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (insertion): [-5, -1, 0, 3, 10]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Обработка массива ID=3
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Min: 25, Max: 100
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sum: 250
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (bubble): [25, 50, 75, 100]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (insertion): [25, 50, 75, 100]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Обработка массива ID=4
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Min: 5, Max: 35
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sum: 80
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (bubble): [5, 15, 25, 35]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Sorted (insertion): [5, 15, 25, 35]
+2026-03-24 01:16:55 INFO  com.arrayapp.Main - Приложение завершено
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Запуск приложения
+2026-03-24 01:20:39 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:20:39 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 11, 2
+2026-03-24 01:20:39 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: -5, 10, 3, -1, 0
+2026-03-24 01:20:39 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 4: 100, 50, 25, 75
+2026-03-24 01:20:39 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 5: 5; 15; 25; 35
+2026-03-24 01:20:39 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 6: Некорректное число:  x3
+2026-03-24 01:20:39 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 7: Некорректное число: {empty string}
+2026-03-24 01:20:39 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 8: Некорректное число: abc
+2026-03-24 01:20:39 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 9: Массив не может быть пустым
+2026-03-24 01:20:39 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 10: 10, , 20
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Обработка массива ID=0
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Min: 1, Max: 3
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sum: 6
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (bubble): [1, 2, 3]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (insertion): [1, 2, 3]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Обработка массива ID=1
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Min: 2, Max: 11
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sum: 13
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (bubble): [2, 11]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (insertion): [2, 11]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Обработка массива ID=2
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Min: -5, Max: 10
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sum: 7
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (bubble): [-5, -1, 0, 3, 10]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (insertion): [-5, -1, 0, 3, 10]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Обработка массива ID=3
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Min: 25, Max: 100
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sum: 250
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (bubble): [25, 50, 75, 100]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (insertion): [25, 50, 75, 100]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Обработка массива ID=4
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Min: 5, Max: 35
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sum: 80
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (bubble): [5, 15, 25, 35]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (insertion): [5, 15, 25, 35]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Обработка массива ID=5
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Min: 10, Max: 20
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sum: 30
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (bubble): [10, 20]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Sorted (insertion): [10, 20]
+2026-03-24 01:20:39 INFO  com.arrayapp.Main - Приложение завершено
+2026-03-24 01:26:03 ERROR com.arrayapp.util.Reader - Ошибка чтения файла: nonexistent.txt (Не удается найти указанный файл)
+2026-03-24 01:26:03 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:26:03 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 4; 5; 6
+2026-03-24 01:26:03 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:26:03 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 2: Некорректное число: abc
+2026-03-24 01:26:03 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: 4, 5, 6
+2026-03-24 01:32:56 ERROR com.arrayapp.util.Reader - Ошибка чтения файла: nonexistent.txt (Не удается найти указанный файл)
+2026-03-24 01:32:56 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:32:56 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 4; 5; 6
+2026-03-24 01:32:56 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:32:56 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 2: Некорректное число: abc
+2026-03-24 01:32:56 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: 4, 5, 6
+2026-03-24 01:33:02 ERROR com.arrayapp.util.Reader - Ошибка чтения файла: nonexistent.txt (Не удается найти указанный файл)
+2026-03-24 01:33:02 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:33:02 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 4; 5; 6
+2026-03-24 01:33:02 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:33:02 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 2: Некорректное число: abc
+2026-03-24 01:33:02 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: 4, 5, 6
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Запуск приложения
+2026-03-24 01:33:19 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:33:19 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 11, 2
+2026-03-24 01:33:19 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: -5, 10, 3, -1, 0
+2026-03-24 01:33:19 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 4: 100, 50, 25, 75
+2026-03-24 01:33:19 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 5: 5; 15; 25; 35
+2026-03-24 01:33:19 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 6: Некорректное число:  x3
+2026-03-24 01:33:19 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 7: Некорректное число: {empty string}
+2026-03-24 01:33:19 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 8: Некорректное число: abc
+2026-03-24 01:33:19 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 9: Массив не может быть пустым
+2026-03-24 01:33:19 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 10: 10, , 20
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Обработка массива ID=0
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 1, Max: 3
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sum: 6
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [1, 2, 3]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [1, 2, 3]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - === Array ID=0 ===
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Original: [1, 2, 3]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 1, Max: 3, Sum: 6
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [1, 2, 3]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [1, 2, 3]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - 
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Обработка массива ID=1
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 2, Max: 11
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sum: 13
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [2, 11]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [2, 11]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - === Array ID=1 ===
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Original: [11, 2]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 2, Max: 11, Sum: 13
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [2, 11]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [2, 11]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - 
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Обработка массива ID=2
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: -5, Max: 10
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sum: 7
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [-5, -1, 0, 3, 10]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [-5, -1, 0, 3, 10]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - === Array ID=2 ===
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Original: [-5, 10, 3, -1, 0]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: -5, Max: 10, Sum: 7
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [-5, -1, 0, 3, 10]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [-5, -1, 0, 3, 10]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - 
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Обработка массива ID=3
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 25, Max: 100
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sum: 250
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [25, 50, 75, 100]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [25, 50, 75, 100]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - === Array ID=3 ===
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Original: [100, 50, 25, 75]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 25, Max: 100, Sum: 250
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [25, 50, 75, 100]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [25, 50, 75, 100]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - 
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Обработка массива ID=4
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 5, Max: 35
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sum: 80
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [5, 15, 25, 35]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [5, 15, 25, 35]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - === Array ID=4 ===
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Original: [5, 15, 25, 35]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 5, Max: 35, Sum: 80
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [5, 15, 25, 35]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [5, 15, 25, 35]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - 
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Обработка массива ID=5
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 10, Max: 20
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sum: 30
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [10, 20]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [10, 20]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - === Array ID=5 ===
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Original: [10, 20]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Min: 10, Max: 20, Sum: 30
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (bubble): [10, 20]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Sorted (insertion): [10, 20]
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - 
+2026-03-24 01:33:19 INFO  com.arrayapp.Main - Приложение завершено
+2026-03-24 01:40:58 ERROR com.arrayapp.util.Reader - Ошибка чтения файла: nonexistent.txt (Не удается найти указанный файл)
+2026-03-24 01:40:58 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:40:58 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 4; 5; 6
+2026-03-24 01:40:58 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:40:58 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 2: Некорректное число: abc
+2026-03-24 01:40:58 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: 4, 5, 6
+2026-03-24 01:41:02 ERROR com.arrayapp.util.Reader - Ошибка чтения файла: nonexistent.txt (Не удается найти указанный файл)
+2026-03-24 01:41:02 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:41:02 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 4; 5; 6
+2026-03-24 01:41:02 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:41:02 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 2: Некорректное число: abc
+2026-03-24 01:41:02 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: 4, 5, 6
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Запуск приложения
+2026-03-24 01:41:06 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:41:06 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 11, 2
+2026-03-24 01:41:06 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: -5, 10, 3, -1, 0
+2026-03-24 01:41:06 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 4: 100, 50, 25, 75
+2026-03-24 01:41:06 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 5: 5; 15; 25; 35
+2026-03-24 01:41:06 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 6: Некорректное число:  x3
+2026-03-24 01:41:06 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 7: Некорректное число: {empty string}
+2026-03-24 01:41:06 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 8: Некорректное число: abc
+2026-03-24 01:41:06 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 9: Массив не может быть пустым
+2026-03-24 01:41:06 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 10: 10, , 20
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Обработка массива ID=0
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 1, Max: 3
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sum: 6
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [1, 2, 3]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [1, 2, 3]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - === Array ID=0 ===
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Original: [1, 2, 3]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 1, Max: 3, Sum: 6
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [1, 2, 3]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [1, 2, 3]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - 
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Обработка массива ID=1
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 2, Max: 11
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sum: 13
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [2, 11]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [2, 11]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - === Array ID=1 ===
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Original: [11, 2]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 2, Max: 11, Sum: 13
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [2, 11]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [2, 11]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - 
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Обработка массива ID=2
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: -5, Max: 10
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sum: 7
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [-5, -1, 0, 3, 10]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [-5, -1, 0, 3, 10]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - === Array ID=2 ===
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Original: [-5, 10, 3, -1, 0]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: -5, Max: 10, Sum: 7
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [-5, -1, 0, 3, 10]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [-5, -1, 0, 3, 10]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - 
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Обработка массива ID=3
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 25, Max: 100
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sum: 250
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [25, 50, 75, 100]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [25, 50, 75, 100]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - === Array ID=3 ===
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Original: [100, 50, 25, 75]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 25, Max: 100, Sum: 250
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [25, 50, 75, 100]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [25, 50, 75, 100]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - 
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Обработка массива ID=4
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 5, Max: 35
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sum: 80
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [5, 15, 25, 35]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [5, 15, 25, 35]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - === Array ID=4 ===
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Original: [5, 15, 25, 35]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 5, Max: 35, Sum: 80
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [5, 15, 25, 35]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [5, 15, 25, 35]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - 
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Обработка массива ID=5
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 10, Max: 20
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sum: 30
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [10, 20]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [10, 20]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - === Array ID=5 ===
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Original: [10, 20]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Min: 10, Max: 20, Sum: 30
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (bubble): [10, 20]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Sorted (insertion): [10, 20]
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - 
+2026-03-24 01:41:06 INFO  com.arrayapp.Main - Приложение завершено
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Запуск приложения
+2026-03-24 01:43:30 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 1: 1, 2, 3
+2026-03-24 01:43:30 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 2: 11, 2
+2026-03-24 01:43:30 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 3: -5, 10, 3, -1, 0
+2026-03-24 01:43:30 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 4: 100, 50, 25, 75
+2026-03-24 01:43:30 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 5: 5; 15; 25; 35
+2026-03-24 01:43:30 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 6: Некорректное число:  x3
+2026-03-24 01:43:30 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 7: Некорректное число: {empty string}
+2026-03-24 01:43:30 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 8: Некорректное число: abc
+2026-03-24 01:43:30 ERROR com.arrayapp.util.Reader - Ошибка валидации в строке 9: Массив не может быть пустым
+2026-03-24 01:43:30 INFO  com.arrayapp.util.Reader - Успешно прочитан массив из строки 10: 10, , 20
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Обработка массива ID=0
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 1, Max: 3
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sum: 6
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [1, 2, 3]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [1, 2, 3]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - === Array ID=0 ===
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Original: [1, 2, 3]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 1, Max: 3, Sum: 6
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [1, 2, 3]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [1, 2, 3]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - 
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Обработка массива ID=1
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 2, Max: 11
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sum: 13
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [2, 11]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [2, 11]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - === Array ID=1 ===
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Original: [11, 2]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 2, Max: 11, Sum: 13
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [2, 11]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [2, 11]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - 
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Обработка массива ID=2
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: -5, Max: 10
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sum: 7
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [-5, -1, 0, 3, 10]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [-5, -1, 0, 3, 10]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - === Array ID=2 ===
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Original: [-5, 10, 3, -1, 0]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: -5, Max: 10, Sum: 7
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [-5, -1, 0, 3, 10]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [-5, -1, 0, 3, 10]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - 
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Обработка массива ID=3
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 25, Max: 100
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sum: 250
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [25, 50, 75, 100]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [25, 50, 75, 100]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - === Array ID=3 ===
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Original: [100, 50, 25, 75]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 25, Max: 100, Sum: 250
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [25, 50, 75, 100]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [25, 50, 75, 100]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - 
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Обработка массива ID=4
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 5, Max: 35
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sum: 80
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [5, 15, 25, 35]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [5, 15, 25, 35]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - === Array ID=4 ===
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Original: [5, 15, 25, 35]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 5, Max: 35, Sum: 80
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [5, 15, 25, 35]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [5, 15, 25, 35]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - 
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Обработка массива ID=5
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 10, Max: 20
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sum: 30
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [10, 20]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [10, 20]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - === Array ID=5 ===
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Original: [10, 20]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Min: 10, Max: 20, Sum: 30
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (bubble): [10, 20]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Sorted (insertion): [10, 20]
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - 
+2026-03-24 01:43:30 INFO  com.arrayapp.Main - Приложение завершено
